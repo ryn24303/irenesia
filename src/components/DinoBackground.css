@@ -1,0 +1,33 @@
+.dino-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.dino {
+  position: absolute;
+}
+
+.dino svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  fill: var(--dino-fill);
+  stroke: var(--dino-stroke);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.dino .dino__line {
+  fill: none;
+  stroke-width: 2.5;
+}
+
+.dino .dino__eye {
+  fill: var(--dino-stroke);
+  stroke: none;
+}
